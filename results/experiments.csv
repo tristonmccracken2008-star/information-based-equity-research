@@ -1,0 +1,167 @@
+id,category,kind,outcome,reason
+E1,Merger news and pending deals,signal,rejected,already in the price
+E2,Merger news and pending deals,signal,superseded,already in the price
+E3,Merger news and pending deals,signal,rejected,already in the price
+E3b,Merger news and pending deals,audit,corrected,
+E4,Merger news and pending deals,signal,lead,
+E5,Merger news and pending deals,signal,weakened,
+E7,Merger news and pending deals,execution,rejected,could not be traded
+E8,Merger news and pending deals,signal,rejected,no effect beyond chance
+E9,Merger news and pending deals,tool,running,
+E6,Merger news and pending deals,tool,running,
+E11,Merger news and pending deals,execution,done,
+E12,Merger news and pending deals,portfolio,superseded,
+E13,Merger news and pending deals,tool,running,
+E14,Merger news and pending deals,signal,weakened,too few cases
+E15,Merger news and pending deals,tool,done,
+E16,Merger news and pending deals,signal,rejected,too few cases
+E17,Merger news and pending deals,execution,superseded,
+E18,Merger news and pending deals,execution,superseded,could not be traded
+E18b,Merger news and pending deals,audit,corrected,
+E19,Merger news and pending deals,audit,done,
+E20,Other SEC filings and company events,signal,rejected,no effect beyond chance
+E21,Merger news and pending deals,signal,superseded,
+E22,Merger news and pending deals,portfolio,superseded,
+E6b,Merger news and pending deals,tool,running,
+E23,Merger news and pending deals,execution,done,
+E24,Merger news and pending deals,signal,rejected,already in the price
+E25,Merger news and pending deals,audit,corrected,
+L1,Merger news and pending deals,tool,running,
+E26,Insider purchases (Form 4),signal,survived,
+E26s2,Insider purchases (Form 4),signal,rejected,faded over time
+E27,Other SEC filings and company events,signal,rejected,no effect beyond chance
+E28,Other SEC filings and company events,signal,rejected,no effect beyond chance
+E28b,Other SEC filings and company events,signal,rejected,already in the price
+E29,Merger news and pending deals,audit,corrected,
+P4,Portfolio and implementation,tool,done,
+E30,Insider purchases (Form 4),one-time,passed,
+E30b,Insider purchases (Form 4),audit,done,
+E31,Merger news and pending deals,tool,rejected,already in the price
+E32,Other SEC filings and company events,signal,rejected,costs exceeded the gain
+E33,Other SEC filings and company events,signal,rejected,no effect beyond chance
+E34,Insider purchases (Form 4),portfolio,done,
+E35,Insider purchases (Form 4),signal,rejected,failed on the second period or its required mark
+E36,Insider purchases (Form 4),signal,done,
+E37,Insider purchases (Form 4),signal,rejected,failed on the second period or its required mark
+E38,Insider purchases (Form 4),audit,corrected,
+E41,Other SEC filings and company events,signal,rejected,no effect beyond chance
+E42,Reported financial figures and earnings,signal,rejected,failed on the second period or its required mark
+E43,Other SEC filings and company events,one-time,weakened,faded over time
+E46,Insider purchases (Form 4),signal,rejected,no effect beyond chance
+E47,Insider purchases (Form 4),signal,rejected,no effect beyond chance
+E48,Insider purchases (Form 4),execution,rejected,no effect beyond chance
+E49,Insider purchases (Form 4),signal,rejected,no effect beyond chance
+E50,Insider purchases (Form 4),signal,rejected,added nothing to N3
+E51,Insider purchases (Form 4),portfolio,rejected,added nothing to N3
+E52,Insider purchases (Form 4),one-time,rejected,failed on the second period or its required mark
+E53,Insider purchases (Form 4),execution,rejected,no effect beyond chance
+E54,Insider purchases (Form 4),audit,corrected,
+E55,"Government, agency and other outside sources",signal,rejected,could not be traded
+E56,Other SEC filings and company events,signal,lead,
+E57,Other SEC filings and company events,one-time,passed,
+E58,Other SEC filings and company events,portfolio,rejected,added nothing to N3
+E60,Other SEC filings and company events,portfolio,rejected,added nothing to N3
+E59,Other SEC filings and company events,audit,weakened,costs exceeded the gain
+E61,Insider purchases (Form 4),signal,rejected,faded over time
+E62,Other SEC filings and company events,tool,done,
+E63,Insider purchases (Form 4),portfolio,done,
+E64,Insider purchases (Form 4),portfolio,done,
+E65,Portfolio and implementation,tool,done,
+E66,Insider purchases (Form 4),portfolio,done,
+E67,Insider purchases (Form 4),execution,done,
+E68,Other SEC filings and company events,signal,rejected,added nothing to N3
+E69,Other SEC filings and company events,one-time,rejected,failed on the second period or its required mark
+E70,Merger news and pending deals,signal,rejected,no effect beyond chance
+E71,Order flow and forced trading,signal,open,could not be traded
+E72,Merger news and pending deals,execution,weakened,too few cases
+E73,Merger news and pending deals,signal,open,too few cases
+E74,Other SEC filings and company events,signal,rejected,no effect beyond chance
+E75,Insider purchases (Form 4),portfolio,done,
+E76,Insider purchases (Form 4),signal,rejected,failed on the second period or its required mark
+E77,Insider purchases (Form 4),tool,done,
+E78,Short-side tests,signal,rejected,could not be traded
+E79,Other SEC filings and company events,signal,rejected,no effect beyond chance
+E80,"Linked companies (rivals, suppliers, owners)",signal,rejected,already in the price
+E81,Other SEC filings and company events,signal,rejected,no effect beyond chance
+E82,"Government, agency and other outside sources",signal,rejected,opposite direction
+E83,Other SEC filings and company events,signal,rejected,no effect beyond chance
+E84,Insider purchases (Form 4),signal,rejected,failed on the second period or its required mark
+E85,Reported financial figures and earnings,signal,rejected,faded over time
+E86,"Linked companies (rivals, suppliers, owners)",signal,rejected,no effect beyond chance
+E87,Short-side tests,signal,lead,could not be traded
+E88,Short-side tests,one-time,passed,could not be traded
+E89,Insider purchases (Form 4),signal,shadow,
+E90,Other SEC filings and company events,signal,rejected,no effect beyond chance
+E91,Insider purchases (Form 4),signal,shadow,
+E92,Insider purchases (Form 4),signal,shadow,
+E93,Insider purchases (Form 4),portfolio,superseded,
+E94,Merger news and pending deals,signal,lead,
+E95,Insider purchases (Form 4),portfolio,shadow,
+E96,Other SEC filings and company events,signal,rejected,driven by a few large gains
+E97,"Government, agency and other outside sources",signal,rejected,too few cases
+E98,Insider purchases (Form 4),signal,rejected,no effect beyond chance
+E99,"Linked companies (rivals, suppliers, owners)",signal,rejected,already in the price
+E100,Merger news and pending deals,one-time,rejected,failed on the second period or its required mark
+E101,Other SEC filings and company events,signal,rejected,driven by a few large gains
+E102,"Government, agency and other outside sources",signal,rejected,no effect beyond chance
+E103,Insider purchases (Form 4),execution,rejected,already in the price
+E104,Insider purchases (Form 4),signal,lead,
+E105,Insider purchases (Form 4),audit,weakened,faded over time
+E106,Insider purchases (Form 4),signal,rejected,failed on the second period or its required mark
+E107,Insider purchases (Form 4),signal,rejected,failed on the second period or its required mark
+E108,Insider purchases (Form 4),signal,lead,faded over time
+E109,Insider purchases (Form 4),one-time,rejected,failed on the second period or its required mark
+E110,Insider purchases (Form 4),signal,rejected,no effect beyond chance
+E111,Order flow and forced trading,signal,rejected,already in the price
+E112,Order flow and forced trading,signal,rejected,already in the price
+E113,Order flow and forced trading,signal,rejected,no effect beyond chance
+E114,Insider purchases (Form 4),signal,superseded,
+E115,Other SEC filings and company events,signal,rejected,no effect beyond chance
+E116,Insider purchases (Form 4),signal,passed,faded over time
+E117,Insider purchases (Form 4),one-time,passed,faded over time
+E118,Insider purchases (Form 4),audit,weakened,faded over time
+E119,Insider purchases (Form 4),tool,done,
+E120,Insider purchases (Form 4),execution,rejected,no effect beyond chance
+E121,Insider purchases (Form 4),execution,done,
+E122,Insider purchases (Form 4),signal,rejected,no effect beyond chance
+E123,Order flow and forced trading,signal,lead,
+E124,Insider purchases (Form 4),signal,shadow,
+E125,Reported financial figures and earnings,signal,lead,
+E127,Reported financial figures and earnings,one-time,rejected,failed on the second period or its required mark
+E128,Reported financial figures and earnings,signal,rejected,no effect beyond chance
+E129,"Linked companies (rivals, suppliers, owners)",signal,rejected,opposite direction
+E130,Reported financial figures and earnings,signal,rejected,no effect beyond chance
+E131,"Linked companies (rivals, suppliers, owners)",signal,rejected,opposite direction
+E132,Reported financial figures and earnings,signal,rejected,no effect beyond chance
+E133,Reported financial figures and earnings,audit,weakened,failed on the second period or its required mark
+E134,Order flow and forced trading,one-time,rejected,failed on the second period or its required mark
+E135,Order flow and forced trading,audit,weakened,driven by a few large gains
+E136,Reported financial figures and earnings,signal,rejected,added nothing to N3
+E137,"Linked companies (rivals, suppliers, owners)",signal,rejected,no effect beyond chance
+E141a,Other SEC filings and company events,signal,rejected,no effect beyond chance
+E142,"Government, agency and other outside sources",signal,rejected,driven by a few large gains
+E144,Other SEC filings and company events,signal,rejected,opposite direction
+E145,Other SEC filings and company events,signal,rejected,opposite direction
+E146,"Linked companies (rivals, suppliers, owners)",signal,rejected,no effect beyond chance
+E147,"Linked companies (rivals, suppliers, owners)",signal,rejected,no effect beyond chance
+E148,"Linked companies (rivals, suppliers, owners)",signal,rejected,no effect beyond chance
+E150,Reported financial figures and earnings,signal,done,
+E138,"Government, agency and other outside sources",signal,rejected,no effect beyond chance
+E140,"Government, agency and other outside sources",signal,rejected,no effect beyond chance
+E143,"Government, agency and other outside sources",signal,rejected,too few cases
+E151,Other SEC filings and company events,audit,corrected,
+E141b,Other SEC filings and company events,signal,rejected,opposite direction
+E149,Other SEC filings and company events,signal,rejected,no effect beyond chance
+E141c,Other SEC filings and company events,signal,rejected,opposite direction
+E139,Reported financial figures and earnings,signal,rejected,no effect beyond chance
+E126,"Linked companies (rivals, suppliers, owners)",signal,rejected,opposite direction
+E154,"Government, agency and other outside sources",signal,rejected,already in the price
+E153,Public attention and famous people,signal,rejected,costs exceeded the gain
+E156,Public attention and famous people,signal,rejected,driven by a few large gains
+E155,Public attention and famous people,signal,rejected,opposite direction
+E157,Order flow and forced trading,signal,superseded,
+E157b,Order flow and forced trading,signal,weakened,driven by a few large gains
+E152,Public attention and famous people,signal,rejected,no effect beyond chance
+E158,Order flow and forced trading,one-time,undecided,driven by a few large gains
+E159,"Government, agency and other outside sources",signal,rejected,no effect beyond chance
+E160,Portfolio and implementation,portfolio,done,
